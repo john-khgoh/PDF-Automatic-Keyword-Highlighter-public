@@ -20,7 +20,7 @@ A fully automatic smart highlighter app for reading PDF documents quickly. Relev
  - Mike Williamson (rake-modified), Kerry Rodden (tiny-tfidf)
 
 ## Installers
- - Windows (portable.exe)
+ - Windows (Portable.exe)
  - Linux (.AppImage, .deb, .rpm, .pacman)
 
 ### Note to Linux users:
