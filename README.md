@@ -1,1 +1,28 @@
-# PDF-Automatic-Keyword-Highlighter-public
+# PDF Automatic Keyword Highlighter
+
+## What is it?
+A fully automatic smart highlighter app for reading PDF documents quickly. Relevant keywords are searched and highlighted fully automatically by the built-in language models without any inputs.
+
+## Features:
+ - Choose from different algorithms.
+ - Simple UI: A simple and logical user interface. 
+ - Variable number of keywords
+ - Preferences: Longer words, shorter words, absolute score, composite score.   
+   
+## Example use cases:
+ - Read offline academic journals, articles, books, reports and other documents quickly with automated keywords highlights. 
+ - ADHD and dyslexic users can use the app to read more easily. 
+   
+## Instructions:
+ - Click on the 'File' menu > 'Open File' > Select a PDF document. 
+
+## Special thanks to:
+ - Mike Williamson (rake-modified), Kerry Rodden (tiny-tfidf)
+
+## Installers
+ - Windows (portable.exe)
+ - Linux (.AppImage, .deb, .rpm, .pacman)
+
+### Note to Linux users:
+You might have to install "libfuse2t64" prior to using/installing the packages. 
+ 
