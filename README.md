@@ -21,7 +21,7 @@ A fully automatic smart highlighter app for reading PDF documents quickly. Relev
 
 ## Installers
  - Windows (Portable.exe)
- - Linux (.AppImage, .deb, .rpm, .pacman)
+ - Linux (.AppImage, .deb, .rpm, .pacman): x86_64 and ARM64
 
 ### Note to Linux users:
 You might have to install "libfuse2t64" prior to using/installing the packages. 
